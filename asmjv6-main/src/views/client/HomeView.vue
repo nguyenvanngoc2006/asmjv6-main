@@ -1,0 +1,434 @@
+<template>
+  <div class="luxury-theme custom-scrollbar-container">
+    <section class="position-relative overflow-hidden p-0 hero-section">
+      <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="6000">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            
+            <div class="hero-overlay"></div>
+            
+            <img src="@/assets/images/banner.jpg" class="d-block w-100 hero-img animate-zoom" alt="WatchStore Banner">
+            
+            <div class="carousel-caption d-flex flex-column justify-content-center h-100 text-start container">
+              <div class="col-lg-8 col-md-10 hero-content" data-aos="fade-right" data-aos-duration="1500">
+                
+                <div class="mb-3">
+                  <h6 class="text-gold font-heading text-uppercase fw-bold letter-spacing-3 mb-0 fs-6">KỶ NGUYÊN MỚI 2026</h6>
+                </div>
+                
+                <h1 class="display-3 font-heading fw-black mb-4 hero-title text-uppercase">
+                  <span class="gold-text-gradient-hero">DẤU ẤN CỦA</span> <br> 
+                  <span class="gold-text-gradient-hero"> SỰ KIỆT XUẤT</span>
+                </h1>
+                
+                <p class="text-white mb-5 fs-5 fw-medium letter-spacing-1 hero-subtitle-highlight" data-aos="fade-up" data-aos-delay="200" style="max-width: 600px;">
+                  Khám phá đỉnh cao của kỹ thuật cơ khí và sự tinh xảo trong từng chi tiết thủ công.
+                </p>
+                
+                <div class="d-flex align-items-center hero-action-box" data-aos="fade-up" data-aos-delay="400">
+                  
+                  <div class="crest-container me-3">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                      <defs>
+                        <linearGradient id="gold-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                          <stop offset="0%" stop-color="#f3e5ab"/><stop offset="50%" stop-color="#d4af37"/><stop offset="100%" stop-color="#8b6914"/>
+                        </linearGradient>
+                      </defs>
+                      <path d="M30 35 L40 20 L50 30 L60 20 L70 35 L65 45 L35 45 Z" fill="url(#gold-grad)"/>
+                      <path d="M25 50 L75 50 L75 65 C75 85 50 100 50 100 C50 100 25 85 25 65 Z" fill="url(#gold-grad)"/>
+                      <path d="M30 55 L70 55 L70 65 C70 80 50 92 50 92 C50 92 30 80 30 65 Z" fill="#111"/>
+                      <path d="M40 60 L60 60 L60 80 L40 80 Z" fill="url(#gold-grad)"/>
+                      <path d="M15 50 Q 0 70 20 90" fill="none" stroke="url(#gold-grad)" stroke-width="5"/>
+                      <path d="M85 50 Q 100 70 80 90" fill="none" stroke="url(#gold-grad)" stroke-width="5"/>
+                    </svg>
+                  </div>
+
+                  <router-link to="/products" class="btn-royal-gold">
+                    TÌM HIỂU THÊM
+                  </router-link>
+
+                  <div class="crest-container ms-3">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M30 35 L40 20 L50 30 L60 20 L70 35 L65 45 L35 45 Z" fill="url(#gold-grad)"/>
+                      <path d="M25 50 L75 50 L75 65 C75 85 50 100 50 100 C50 100 25 85 25 65 Z" fill="url(#gold-grad)"/>
+                      <path d="M30 55 L70 55 L70 65 C70 80 50 92 50 92 C50 92 30 80 30 65 Z" fill="#111"/>
+                      <path d="M40 60 L60 60 L60 80 L40 80 Z" fill="url(#gold-grad)"/>
+                      <path d="M15 50 Q 0 70 20 90" fill="none" stroke="url(#gold-grad)" stroke-width="5"/>
+                      <path d="M85 50 Q 100 70 80 90" fill="none" stroke="url(#gold-grad)" stroke-width="5"/>
+                    </svg>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="marquee-section py-4 bg-light border-top border-bottom">
+      <div class="marquee-track">
+        <div class="brand-item" v-for="i in 2" :key="i">
+          <span class="brand-item-content"><i class="bi bi-watch text-dark me-2"></i> ROLEX</span>
+          <span class="brand-item-content"><i class="bi bi-gem text-dark me-2"></i> OMEGA</span>
+          <span class="brand-item-content"><i class="bi bi-stopwatch text-dark me-2"></i> TAG HEUER</span>
+          <span class="brand-item-content"><i class="bi bi-heptagon text-dark me-2"></i> CASIO</span>
+          <span class="brand-item-content"><i class="bi bi-stars text-dark me-2"></i> SEIKO</span>
+          <span class="brand-item-content"><i class="bi bi-lightning-charge text-dark me-2"></i> HUBLOT</span>
+          <span class="brand-item-content"><i class="bi bi-droplet text-dark me-2"></i> PATEK PHILIPPE</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container my-5 py-5">
+      <div class="row g-4 g-lg-5 text-center px-2">
+        <div class="col-md-4" data-aos="flip-up" data-aos-delay="0" data-aos-duration="1000">
+          <div class="feature-box px-4 py-5 h-100 rounded-4 glass-shadow">
+            <div class="feature-icon-box mb-4 mx-auto animate-float"><i class="bi bi-truck fs-2"></i></div>
+            <h5 class="fw-bold font-heading mb-3">Vận chuyển đặc quyền</h5>
+            <p class="text-muted mb-0 fs-6 fw-normal">Giao hàng an toàn tuyệt đối, miễn phí cho đơn hàng trên 5 triệu đồng toàn quốc.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-up" data-aos-delay="200" data-aos-duration="1000">
+          <div class="feature-box px-4 py-5 h-100 rounded-4 glass-shadow">
+            <div class="feature-icon-box mb-4 mx-auto animate-float" style="animation-delay: 0.3s;"><i class="bi bi-shield-check fs-2"></i></div>
+            <h5 class="fw-bold font-heading mb-3">Bảo hành 5 năm</h5>
+            <p class="text-muted mb-0 fs-6 fw-normal">Cam kết chính hãng 100%, bảo dưỡng máy móc trọn đời bởi chuyên gia.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-up" data-aos-delay="400" data-aos-duration="1000">
+          <div class="feature-box px-4 py-5 h-100 rounded-4 glass-shadow">
+            <div class="feature-icon-box mb-4 mx-auto animate-float" style="animation-delay: 0.6s;"><i class="bi bi-arrow-counterclockwise fs-2"></i></div>
+            <h5 class="fw-bold font-heading mb-3">Đổi trả 30 ngày</h5>
+            <p class="text-muted mb-0 fs-6 fw-normal">Trải nghiệm an tâm với chính sách đổi trả tinh gọn, chuyên nghiệp.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container mb-5 pb-5">
+      <div class="p-4 p-md-5 rounded-4" style="background-color: #ebf4fa;">
+        <h3 class="text-center font-heading fw-bold text-dark text-uppercase mb-4">ĐỒNG HỒ NỔI BẬT</h3>
+
+        <div v-if="isLoadingData" class="text-center py-5 my-5">
+          <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status"></div>
+          <p class="mt-4 fw-bold text-uppercase letter-spacing-2 text-muted animate-pulse">Đang tải dữ liệu...</p>
+        </div>
+
+        <div v-else>
+          <div class="row g-3">
+            <div class="col-lg-3 col-md-4 col-6" v-for="(p, index) in localBestSellers" :key="p.id" data-aos="fade-up" :data-aos-delay="index * 100">
+              <div class="card h-100 border-0 shadow-sm rounded-3 product-card-shopdongho bg-white">
+                
+                <div class="position-relative text-center p-3 pb-4">
+                  <router-link :to="`/product/${p.id}`">
+                    <img :src="getImageUrl(p.imageUrl)" class="img-fluid transition-all hover-zoom" style="height: 200px; width: 100%; object-fit: contain;" :alt="p.name">
+                  </router-link>
+
+                  <div v-if="isSaleActive(p) && getCountdown(p.discountEnd)" class="flash-sale-timer shadow-sm">
+                    <div class="timer-item" v-if="getCountdown(p.discountEnd).d > 0">
+                      <span class="t-val">{{ getCountdown(p.discountEnd).d }}</span>
+                      <span class="t-lbl">NGÀY</span>
+                    </div>
+                    <span class="timer-colon" v-if="getCountdown(p.discountEnd).d > 0">:</span>
+                    
+                    <div class="timer-item">
+                      <span class="t-val">{{ getCountdown(p.discountEnd).h }}</span>
+                      <span class="t-lbl">GIỜ</span>
+                    </div>
+                    <span class="timer-colon">:</span>
+                    <div class="timer-item">
+                      <span class="t-val">{{ getCountdown(p.discountEnd).m }}</span>
+                      <span class="t-lbl">PHÚT</span>
+                    </div>
+                    <span class="timer-colon">:</span>
+                    <div class="timer-item">
+                      <span class="t-val text-gold">{{ getCountdown(p.discountEnd).s }}</span>
+                      <span class="t-lbl text-gold">GIÂY</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="card-body text-center p-3 pt-2 d-flex flex-column border-top" style="background: #fafafa;">
+                  <h6 class="card-title mb-2">
+                    <router-link :to="`/product/${p.id}`" class="text-dark text-decoration-none fw-bold font-heading" style="font-size: 0.95rem; line-height: 1.4;">
+                      {{ p.name }}
+                    </router-link>
+                  </h6>
+                  
+                  <div class="mt-auto">
+                    <template v-if="isSaleActive(p)">
+                      <del class="text-muted small d-block mb-1">{{ formatPrice(p.price) }}</del>
+                      <div class="fw-bold text-danger font-heading" style="font-size: 1.1rem;">
+                        {{ formatPrice(calculateSalePrice(p.price, p.discount)) }}
+                        <span class="badge bg-danger ms-1 align-top" style="font-size: 0.65rem;">-{{ p.discount }}%</span>
+                      </div>
+                    </template>
+                    <template v-else>
+                      <div class="fw-bold text-dark mt-2 font-heading" style="font-size: 1.1rem;">
+                        {{ formatPrice(p.price) }}
+                      </div>
+                    </template>
+
+                    <div class="text-warning mt-2" style="font-size: 0.85rem;">
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center mt-5 mb-2" data-aos="fade-up">
+            <router-link to="/products" class="btn btn-outline-dark rounded-pill px-5 py-2 fw-bold text-uppercase transition-all btn-view-all-bottom font-heading letter-spacing-1">
+              Xem tất cả tuyệt tác
+            </router-link>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</template>
+
+<script setup>
+import { ref, onMounted, onUnmounted, nextTick } from 'vue'; 
+import api from '@/api/index'; 
+import AOS from 'aos';
+import 'aos/dist/aos.css';
+
+const localBestSellers = ref([]);
+const isLoadingData = ref(true);
+
+// 1. STATE THỜI GIAN THỰC
+const nowRef = ref(new Date());
+let timerInterval = null;
+
+onMounted(async () => {
+  AOS.init({ offset: 80, duration: 1000, easing: 'ease-out-cubic', once: true });
+  
+  timerInterval = setInterval(() => {
+    nowRef.value = new Date();
+  }, 1000);
+
+  try {
+    isLoadingData.value = true;
+    const res = await api.get('/products'); 
+    const allProducts = res.data.products || [];
+    localBestSellers.value = allProducts.slice(0, 8); 
+    
+    await nextTick();
+    AOS.refresh(); 
+
+  } catch (error) {
+    console.error("Lỗi khi load data trang chủ:", error);
+  } finally {
+    isLoadingData.value = false; 
+  }
+});
+
+onUnmounted(() => {
+  if (timerInterval) clearInterval(timerInterval);
+});
+
+// 2. HÀM XỬ LÝ ẢNH & TIỀN TỆ
+const getImageUrl = (img) => {
+  if (!img || img === 'null') return 'https://via.placeholder.com/50';
+  const firstImg = (img.split(',')[0] || '').trim();
+  if (firstImg.startsWith('http')) return firstImg;
+  return `http://localhost:8080/images/${firstImg}`; 
+};
+
+const formatPrice = (value) => {
+  if (!value) return '0 ₫';
+  return new Intl.NumberFormat('vi-VN').format(value) + ' ₫';
+};
+
+const calculateSalePrice = (price, discount) => {
+  return price * (1 - (discount || 0) / 100);
+};
+
+// 3. HÀM CHUYỂN ĐỔI CHUỖI THỜI GIAN TỪ JAVA
+const parseJavaDate = (str) => {
+  if (!str) return new Date(0);
+  if (str.includes('T')) return new Date(str);
+  
+  const [datePart, timePart] = str.split(' ');
+  if (!datePart || !timePart) return new Date(0);
+  
+  const [d, m, y] = datePart.split('/');
+  return new Date(`${y}-${m}-${d}T${timePart}`);
+};
+
+// 4. HÀM KIỂM TRA KHUYẾN MÃI
+const isSaleActive = (p) => {
+  if (!p.discount || p.discount <= 0 || !p.discountStart || !p.discountEnd) return false;
+  const start = parseJavaDate(p.discountStart);
+  const end = parseJavaDate(p.discountEnd);
+  return nowRef.value >= start && nowRef.value <= end;
+};
+
+// 5. HÀM TÍNH TOÁN BỘ ĐẾM NGƯỢC
+const getCountdown = (endDateStr) => {
+  const end = parseJavaDate(endDateStr);
+  const diff = end - nowRef.value;
+
+  if (diff <= 0) return null; 
+
+  const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+  const m = Math.floor((diff / 1000 / 60) % 60);
+  const s = Math.floor((diff / 1000) % 60);
+
+  return {
+    d: d > 0 ? d : 0,
+    h: h.toString().padStart(2, '0'),
+    m: m.toString().padStart(2, '0'),
+    s: s.toString().padStart(2, '0')
+  };
+};
+</script>
+
+<style scoped>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap');
+
+/* Global & Variables */
+.luxury-theme {
+  font-family: 'Inter', sans-serif;
+  color: #333;
+  --gold: #d4af37;
+  --gold-light: #f3e5ab;
+  --gold-dark: #aa8822;
+  --dark: #111;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+.font-heading { font-family: 'Montserrat', sans-serif; }
+.fw-black { font-weight: 900; } 
+.text-gold { color: var(--gold) !important; }
+.border-gold { border-color: var(--gold) !important; }
+.letter-spacing-1 { letter-spacing: 1px; }
+.letter-spacing-2 { letter-spacing: 2px; }
+.letter-spacing-3 { letter-spacing: 4px; }
+.transition-all { transition: all 0.3s ease; }
+
+/* ==========================================
+   CSS HERO SECTION (CHUẨN HÌNH SỐ 2)
+========================================== */
+.hero-section { background-color: #000; position: relative; border-bottom: 2px solid var(--gold); } 
+.hero-img { height: 90vh; min-height: 650px; width: 100%; object-fit: cover; object-position: right center; } 
+
+/* Lớp phủ che mờ chữ trong ảnh gốc */
+.hero-overlay {
+  position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+  background: linear-gradient(90deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0.8) 40%, rgba(0,0,0,0) 100%); z-index: 1;
+}
+.hero-content { position: relative; z-index: 2; padding-top: 40px; }
+
+/* Chữ đúc vàng siêu đậm */
+.gold-text-gradient-hero {
+  background: linear-gradient(to bottom, #f3e5ab 0%, #cca43b 45%, #8b6914 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0px 4px 6px rgba(0,0,0,0.9));
+  display: inline-block;
+  line-height: 1.15;
+}
+
+/* Nút bấm viền kép khối vàng */
+.btn-royal-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to bottom, #d4af37 0%, #aa771c 100%);
+  color: #111 !important; 
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 1rem;
+  letter-spacing: 1.5px;
+  text-decoration: none;
+  padding: 12px 30px;
+  border-radius: 4px;
+  border: 2px solid #111;
+  box-shadow: 0 0 0 2px #d4af37, 0 10px 25px rgba(0,0,0,0.6);
+  transition: all 0.3s ease;
+}
+.btn-royal-gold:hover {
+  background: linear-gradient(to bottom, #f3e5ab 0%, #d4af37 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 0 0 2px #f3e5ab, 0 15px 30px rgba(0,0,0,0.8);
+}
+
+.crest-container { width: 55px; height: 55px; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.8)); }
+
+/* ==========================================
+   CÁC CSS CŨ BÊN DƯỚI (GIỮ NGUYÊN)
+========================================== */
+.product-card-shopdongho {
+  transition: all 0.4s ease; border: 1px solid transparent !important;
+}
+.product-card-shopdongho:hover {
+  transform: translateY(-5px); box-shadow: 0 15px 35px rgba(0,0,0,0.08) !important; border-color: #D4AF37 !important;
+}
+.hover-zoom { transition: transform 0.4s ease; }
+.product-card-shopdongho:hover .hover-zoom { transform: scale(1.08); }
+
+.flash-sale-timer {
+  position: absolute; bottom: 0px; left: 50%; transform: translateX(-50%);
+  background: rgba(17, 17, 17, 0.9); backdrop-filter: blur(5px);
+  border: 1px solid rgba(212, 175, 55, 0.4); border-radius: 4px; padding: 5px 10px;
+  display: flex; align-items: center; color: #fff; z-index: 10; white-space: nowrap;
+}
+.timer-item { display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 25px; }
+.timer-item .t-val { font-size: 13px; font-weight: 800; font-family: 'Montserrat', sans-serif; line-height: 1.1; }
+.timer-item .t-lbl { font-size: 7px; text-transform: uppercase; letter-spacing: 1px; color: #a0a0a0; margin-top: 2px; }
+.timer-colon { font-size: 12px; font-weight: bold; margin: 0 3px; color: #666; align-self: flex-start; padding-top: 1px; }
+
+.btn-view-all-bottom { border-width: 2px; background-color: transparent; color: #111; }
+.btn-view-all-bottom:hover { background-color: #111; color: #fff; transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,0.1); border-color: #111; }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--gold-dark); }
+
+@keyframes float { 0% { transform: translateY(0px); } 50% { transform: translateY(-12px); } 100% { transform: translateY(0px); } }
+.animate-float { animation: float 5s ease-in-out infinite; }
+@keyframes pulse-opacity { 0% { opacity: 1; } 50% { opacity: 0.5; } 100% { opacity: 1; } }
+.animate-pulse { animation: pulse-opacity 2.5s infinite; }
+@keyframes cinematic-zoom { 0% { transform: scale(1) translateY(0); filter: brightness(0.95); } 100% { transform: scale(1.12) translateY(-15px); filter: brightness(0.85); } }
+.animate-zoom { animation: cinematic-zoom 30s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite alternate; }
+
+.marquee-section { 
+  overflow: hidden; white-space: nowrap; position: relative; 
+  -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+.marquee-track { display: inline-flex; animation: scroll 35s linear infinite; }
+.marquee-section:hover .marquee-track { animation-play-state: paused; }
+.brand-item { display: flex; }
+.brand-item-content {
+  margin: 0 60px; opacity: 0.3; transition: all 0.5s; font-size: 1.4rem; 
+  font-family: 'Montserrat', sans-serif; font-weight: 800; color: #000; display: flex; align-items: center;
+}
+.brand-item-content:hover { opacity: 1; transform: scale(1.15) translateY(-5px); color: var(--gold); }
+@keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+.feature-box { background: #ffffff; border: 1px solid rgba(0,0,0,0.02); transition: all 0.6s cubic-bezier(0.25, 1, 0.5, 1); box-shadow: 0 5px 15px rgba(0,0,0,0.03); }
+.glass-shadow:hover { transform: translateY(-15px); box-shadow: 0 20px 40px rgba(0,0,0,0.06), 0 1px 3px rgba(0,0,0,0.02) !important; border-color: rgba(212, 175, 55, 0.3); }
+.feature-icon-box { width: 80px; height: 80px; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #f8f9fa, #e9ecef); border-radius: 50%; transition: all 0.5s ease; color: #333; }
+.feature-box:hover .feature-icon-box { background: var(--dark); color: var(--gold) !important; transform: scale(1.1) rotate(5deg); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+.feature-box:hover .feature-icon-box i { color: var(--gold) !important; }
+
+/* Responsive */
+@media (max-width: 991px) { .hero-title { font-size: 3.5rem; } }
+@media (max-width: 767px) { 
+  .hero-title { font-size: 2.2rem; } 
+  .btn-royal-gold { margin: 0 10px; padding: 10px 15px; font-size: 0.9rem;} 
+  .crest-container { width: 40px; height: 40px; }
+}
+</style>
